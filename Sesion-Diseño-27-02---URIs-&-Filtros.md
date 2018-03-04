@@ -19,13 +19,14 @@ Donde tipo corresponde a ALERTA o HEALTCHECK e información es el posible tipo d
 
 A manera de ejemplo se presenta una trama de alerta de puerta abierta:
 
-### 1:ALERTA:0
+### AR01:1:1
 
 Ahora bien, en cuanto al hub, que se encargará de interpretar la trama serial, agregar el timestap y enviar la información en formato **JSON** al servidor **MQTT**, usará el siguiente formato **JSON**:
 
 ```json
 {
-    "alerta": 0,
+    "id_cerradura": "AR01"
+    "alerta": 1,
     "fecha": "dd MMM yyyy HH:mm:ss,SSS",
     "id_apto": 1
 }
