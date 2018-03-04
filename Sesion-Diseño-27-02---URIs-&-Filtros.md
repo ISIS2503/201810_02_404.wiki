@@ -6,15 +6,16 @@ Siendo posible variar esto despues del +.
 
 Desde la parte fisica se espera mandar a node red por puerto serial la información de las alertas y le healtcheck. Por lo que, se usará un protocolo para la identficación de mensajes:
 
-## ID_APTO:TIPO[:información]
+## ID_ARDUINO:ID_APTO:TIPO[:información]
 
 Donde tipo corresponde a ALERTA o HEALTCHECK e información es el posible tipo de alerta. Ahora bien, ya que se manejarán diferentes alertar, se utilizarán números, empezando desde 0, para identificarlas.
 
-| Identificador | Alerta                |
+| Identificador | Tipo                  |
 | ------------- | --------------------- |
-| 0             | Puerta Abierta        |
-| 1             | Apertura no permitida |
-| 2             | Apertura sospechosa   |
+| 0             | HEALTCHECK            | 
+| 1             | Puerta Abierta        |
+| 2             | Apertura no permitida |
+| 3             | Apertura sospechosa   |
 
 A manera de ejemplo se presenta una trama de alerta de puerta abierta:
 
