@@ -4,7 +4,7 @@ La URI tiene una estructura estandar para todos los stakeholders, en este caso s
 
 Siendo posible variar esto despues del +.
 
-Desde la parte fisica se espera mandar a node red por puerto serial la información de las alertas y le healtcheck. Por lo que, se usará un protocolo para la identficación de mensajes:
+Desde la parte física se espera mandar a node red por puerto serial la información de las alertas y le healtcheck. Por lo que, se usará un protocolo para la identificación de mensajes:
 
 ## ALERTA::TIPO::ID_CERRADURA
 
@@ -24,11 +24,11 @@ A manera de ejemplo se presenta una trama de alerta de puerta abierta:
 Ahora bien, en cuanto al hub, que se encargará de interpretar la trama serial, agregar el timestap y enviar la información en formato **JSON** al servidor **MQTT**, usará el siguiente formato **JSON**:
 
 ```json
-"{
+{
 "sensetime":"2018-03-04T14:49:46.499Z",
 "alert":{
     "type":2,
     "idCerradura":5
     }
-}"
+}
 ```
