@@ -25,7 +25,7 @@ Ahora bien, en cuanto al hub, que se encargará de interpretar la trama serial, 
 
 ```json
 {
-    "id_cerradura": "AR01"
+    "id_cerradura": "AR01",
     "alerta": 1,
     "fecha": "dd MMM yyyy HH:mm:ss,SSS",
     "id_apto": 1
